@@ -1,17 +1,26 @@
 # Ideas:
 * Lawn mower
-* - move straight line until collide perform u turn till reach the end exit
 * Police response
 * Bazooka the balls
-* Build a house
-* Wizard to make wacky ball
-* Hospital try to save them
-* Attack the person
-* Clean up the board
-* Build fences (slow down)
 * Contractor flags construction
+* Build a house
+* Hospital try to save them
+* Build fences (slow down)
+
 * Play sports
+
+* Clean up the board
+* Fill up pocket into swimming pool
+* Attack the person
+* Wizard to make wacky ball
+
 * Particles
+
+# Activities
+Build
+Mow
+Sports
+Attack
 
 # Common Actions
 * Enter
