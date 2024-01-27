@@ -7,23 +7,25 @@ Build a house
 Wizard to make wacky ball
 
 # Common Actions
-Enter
-Exit
-Run away
+* Enter
+* Exit
+* Run away
+* Emote
+* Die
 
 # Unique actions
-Mow grass
-Respond to incident
-Attack ball
-Build
+* Mow grass
+* Respond to incident
+* Attack ball
+* Build
 
 # Stories
-Guy starts mowing lawn
-Gets run over
-Police arrive
-Get run over
-Military comes out
-Blows up ball
+1. Guy starts mowing lawn
+1. Gets run over
+1. Police arrive
+1. Get run over
+1. Military comes out
+1. Blows up ball
 
-Guy starts mowing lawn
-Mini starts building house
+1. Guy starts mowing lawn
+1. Mini starts building house
