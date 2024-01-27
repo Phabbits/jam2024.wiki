@@ -2,10 +2,11 @@
 Lawn mower
 - move straight line until collide perform u turn till reach the end exit
 Police response
-Bazooka balls
+Bazooka the balls
 Build a house
 Wizard to make wacky ball
 Hospital try to save them
+Attack the person
 
 # Common Actions
 * Enter
