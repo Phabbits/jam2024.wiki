@@ -20,6 +20,7 @@ Wizard to make wacky ball
 * Build
 
 # Stories
+## Always squash
 1. Guy starts mowing lawn
 1. Gets run over
 1. Police arrive
@@ -27,5 +28,7 @@ Wizard to make wacky ball
 1. Military comes out
 1. Blows up ball
 
+
+## Pacifist
 1. Guy starts mowing lawn
 1. Mini starts building house
