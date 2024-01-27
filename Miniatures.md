@@ -5,6 +5,7 @@ Police response
 Bazooka balls
 Build a house
 Wizard to make wacky ball
+Hospital try to save them
 
 # Common Actions
 * Enter
@@ -18,6 +19,7 @@ Wizard to make wacky ball
 * Respond to incident
 * Attack ball
 * Build
+* Save person
 
 # Stories
 ## Always squash
